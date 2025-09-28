@@ -78,13 +78,19 @@
     //     echo $a . "</br>";
     //     $a++;
     // } while ($a <= 100);
-    $sum = 0;
-    for ($i = 1; $i <= 20; $i++) {
-        if ($i % 2 == 0) {
-            $sum = $sum + $i;
-        }
-    };
-    echo $sum;
+    // $sum = 0;
+    // for ($i = 1; $i <= 20; $i++) {
+    //     if ($i % 2 == 0) {
+    //         $sum = $sum + $i;
+    //     }
+    // };
+    // echo $sum;
+
+    $arr = [1, 2, 3, 4, "hello", 6, 7, 8];
+    foreach ($arr as $i => $arr) {
+        echo $i;
+    }
+
     ?>
 </body>
 
